@@ -54,17 +54,15 @@ function renderCatalog() {
       hint.textContent = cat.header;
       sec.append(hint);
     }
-    const grid = document.createElement("div");
-    grid.className = "grid";
     cat.items.forEach((item) => {
-      const card = document.createElement("article");
-      card.className = "product";
+      const row = document.createElement("article");
+      row.className = "row";
       if (item.img) {
         const img = document.createElement("img");
         img.src = item.img;
         img.alt = item.name;
         img.loading = "lazy";
-        card.append(img);
+        row.append(img);
       }
       const body = document.createElement("div");
       const title = document.createElement("h4");
@@ -83,10 +81,9 @@ function renderCatalog() {
       a.href = item.href;
       a.textContent = "Order on Bakesy";
       body.append(a);
-      card.append(body);
-      grid.append(card);
+      row.append(body);
+      sec.append(row);
     });
-    sec.append(grid);
     catalogEl.append(sec);
   });
 }

@@ -1,6 +1,6 @@
 window.CATALOG = {
   "logo": "https://static-production.bakesy.app/bi7ynuwbpw3x0j2fsz9i65q765md",
-  "hero": "https://static-production.bakesy.app/v9c4apyo8ejut9vj9tt000m91thl",
+  "hero": "https://static-production.bakesy.app/atrym6v1c2594knimki25prp7xa7",
   "categories": [
     {
       "name": "Party Items",
